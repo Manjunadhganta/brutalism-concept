@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "TheNeueBlack";
+  src: url("/fonts/the-neue-black.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Reusable class for brutalist font */
+.font-brutal {
+  font-family: "TheNeueBlack", monospace, sans-serif;
+}
